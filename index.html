@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+    <section id="Home" class="page-section">
+
+        <header>
+
+            <div id="logo">
+                <a href="#Home">KT</a>
+            </div>
+
+            <button id="opennavbr" onclick="openmenu()">&#8801;</button>
+            <div id="navbr">
+                <li><a href="#Home" class="nav-link">Home</a></li>
+                <li><a href="#About" class="nav-link">About</a></li>
+                <li><a href="#my-offer" class="nav-link">Services</a></li>
+                <li><a href="#project" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <button id="closenavbr" onclick="closemenu()">&times;</button>
+            </div>
+
+        </header>
+
+        <div class="hero">
+
+            <div class="text">
+
+                <h1 id="main-text">
+                    I Build <span>BRANDS</span> <br> that <br>people <span>TRUST</span>
+                </h1>
+
+                <h2 id="sub-text">
+                    <span>HI!</span> i'm Solomon Terlumun <br>I'm a <span id="typing-text"></span>
+                </h2>
+
+                <button id="resume">Download my CV</button>
+                <button id="hire">Hire Me</button>
+            </div>
+
+            <div class="my-image">
+                <img src="solomon.png" alt="pic">
+            </div>
+
+        </div>
+
+        <div class="boxes">
+
+            <div class="box1">(S.E.O) <br> Search Engine Optimization</div>
+            <div class="box2">Lead Generation</div>
+            <div class="box3">Brand Visiual Identity</div>
+
+        </div>
+
+    </section>
+
+    <section id="About" class="page-section">
+
+        <h1 class="about-title">It's <span>All</span> about <span>You</span></h1>
+
+        <div class="wrapper">
+
+            <div class="visual">
+
+                <h1 class="visualize">
+                    You <span>Visualize</span> it <br>
+
+                    <div class="container">
+                        <div class="box-card">
+                            <div class="face front">Visualize</div>
+                            <div class="face back">Create</div>
+                            <div class="face right">Visualize</div>
+                            <div class="face left">Create</div>
+                            <div class="face top">Visualize</div>
+                            <div class="face bottom">Create</div>
+                        </div>
+                    </div>
+
+                    I <span>Create</span> it
+                </h1>
+
+            </div>
+
+            <div class="my-work">
+
+                <h1 class="web">Website Development</h1>
+                <p class="web-content">Lorem ipsum, dolor sit amet consectetur adipisicing elit. <br> Corporis voluptates tempora fugiat voluptate repudiandae <br> et officia totam similique quasi sed cum repellat nemo aliquid <br> a eveniet alias, perspiciatis ab autem.</p>
+                
+                <h1 class="design">Graphics Design</h1>
+                <p class="design-content">Lorem ipsum, dolor sit amet consectetur adipisicing elit. <br> Corporis voluptates tempora fugiat voluptate repudiandae <br> et officia totam similique quasi sed cum repellat nemo aliquid <br> a eveniet alias, perspiciatis ab autem.</p>
+                
+                <h1 class="marketing">Digital Marketing</h1>
+                <p class="marketing">Lorem ipsum, dolor sit amet consectetur adipisicing elit. <br> Corporis voluptates tempora fugiat voluptate repudiandae <br> et officia totam similique quasi sed cum repellat nemo aliquid <br> a eveniet alias, perspiciatis ab autem.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="my-offer" class="page-section">
+
+        <h1 class="my-offer-title">Offers For <span>You</span></h1>
+
+        <div class="service">
+
+            <div class="card1">
+                
+                <img src="lead.png" alt="" id="lead">
+                <h1>Lead Generation</h1>
+                <p class="lead-content">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. <br>
+                    Facere, earum debitis quia beatae esse reiciendis quaerat quibusdam quod. <br>
+                    Quibusdam consequuntur ipsa aperiam repellat aut, <br> cum rem porro facilis temporibus fugiat?
+                </p>
+
+            </div>
+            <div class="card2">
+
+                <img src="sales.png" alt="" id="sales">
+                <h1>Sales Conversion</h1>
+                <p class="sales-content">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. <br>
+                    Facere, earum debitis quia beatae esse reiciendis quaerat quibusdam quod. <br>
+                    Quibusdam consequuntur ipsa aperiam repellat aut, <br> cum rem porro facilis temporibus fugiat?
+                </p>
+
+            </div>
+            <div class="card3">
+
+                <img src="brand.png" alt="" id="brand">
+                <h1>Visiual Identity</h1>
+                <p class="brand-content">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. <br>
+                    Facere, earum debitis quia beatae esse reiciendis quaerat quibusdam quod. <br>
+                    Quibusdam consequuntur ipsa aperiam repellat aut, <br> cum rem porro facilis temporibus fugiat?
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="project" class="page-section">
+        <h1 class="project-title">My <span>Projects</span></h1>
+        <div class="projects">
+
+            <div class="project1">
+                <div class="project1-head">
+                    <h1>Coffee Website</h1>
+                    <p class="project1-content">Lorem ipsum dolor sit amet <br>consectetur adipisicing elit. <br> 
+                    Lorem ipsum dolor sit amet <br>consectetur adipisicing elit. <br> Quisquam, quod.</p>
+                    <a href="coffe-website.html" id="view-project1">View project</a>
+                </div>
+                <img src="coffee.png" alt="">
+            </div>
+
+            <div class="project2">
+                <div class="project2-head">
+                    <h1>Recipe App</h1>
+                    <p class="project2-content">Lorem ipsum dolor sit amet <br>consectetur adipisicing elit. <br>
+                    Lorem ipsum dolor sit amet <br>consectetur adipisicing elit. <br> Quisquam, quod.</p>
+                    <a href="recipe-website.html" id="view-project2">View project</a>
+                </div>
+                <img src="recipe.png" alt="">
+            </div>
+
+            <div class="project3">
+                <div class="project3-head">
+                    <h1>Image Searcher</h1>
+                    <p class="project3-content">Lorem ipsum dolor sit amet <br>consectetur adipisicing elit. <br>
+                    Lorem ipsum dolor sit amet <br>consectetur adipisicing elit. <br> Quisquam, quod.</p>
+                    <a href="image.html" id="view-project3">View project</a>
+                </div>
+                <img src="image-search.png" alt="">
+            </div>
+        </div>
+        <div id="view-more">
+            <a href="view-more.html" >view more projects</a>
+        </div>
+        
+    </section>
+
+    <section id="contact" class="page-section">
+        <h1 class="contact-title">Need my <span>Services?</span></h1>
+        <p class="remarks">Any remarks or questions?, just send a D.M</p>
+
+        <div class="contact-form">
+            <form action="" id="form-contact">
+                <h1 class="get-in-touch">Get in touch</h1>
+                <input type="text" id="first-name" placeholder="First Name" required>
+                <small class="error-message" id="firstnameError"></small>
+                <br>
+                <input type="text" id="last-name" placeholder="last Name" required>
+                <small class="error-message" id="lastnameError"></small>
+                <br>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <small class="error-message" id="emailError"></small>
+                <br>
+                <textarea name="" id="messsage"  placeholder="Your Message" rows="5" required></textarea>
+                <small class="error-message" id="messageError"></small>
+                <br>
+                <button type="submit" id="send">Send Message</button>
+            </form>
+
+            <div id="socials">
+                <h1 class="social">My socials</h1>
+                <p class="social-message">Send a Message and i will get back to you as soon as possible.</p>
+
+                <div class="social-media-icons">
+                    <a href="https://www.tiktok.com" target="_blank" class="social-icon github" title="Github">
+                        <i class="fa-brands fa-github"></i>
+                    <a href="https://www.facebook.com" target="_blank" class="social-icon tiktok" title="Tiktok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                    <a href="https://wa.me/" target="_blank" class="social-icon whatsapp" title="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank" class="social-icon instagram" title="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="foot-bottom">
+            <h2>Solomon <br>Terlumun</h2>
+            <div class="foot">
+                <ul>
+                    <li>Links</li>
+                    <li><a href="#About" class="footer-link">About</a></li>
+                    <li><a href="#project" class="footer-link">Project</a></li>
+                    <li><a href="#my-offer" class="footer-link">Services</a></li>
+                </ul>
+            </div>
+            <div class="foot-list">
+                 <ul>
+                    <li>kt's coffee shop</li>
+                    <li>kt's coffee shop is nice</li>
+                    <li>shop at kt's coffee shop</li>
+                    <li>kt's coffee shop</li>
+                </ul>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>
